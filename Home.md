@@ -2,15 +2,15 @@
 
 ## **- Features Notes -**
 
-### Controlling the Drone
-### OpenCV Processing
+### *  Controlling the Drone
+### * OpenCV Processing
 
 ## **- Documentation -**
 
-### **API Reference**
+### *  **API Reference**
 
 ## **- Dev Notes -**
-### _Vitamio Integration_
-### **OpenCV Integration**
+### * **Vitamio Integration**
+### * **OpenCV Integration**
 
 
