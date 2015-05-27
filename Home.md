@@ -1,16 +1,16 @@
-### **AR-Drone-Android WIki**
+# **AR-Drone-Android WIki**
 
 ## **- Features Notes -**
 
-**# Controlling the Drone**
-**# OpenCV Processing**
+### **Controlling the Drone**
+### **OpenCV Processing**
 
 ## **- Documentation -**
 
-**# # API Reference**
+### **API Reference**
 
 ## **- Dev Notes -**
-# **Vitamio Integration**
-# **OpenCV Integration**
+### **Vitamio Integration**
+### **OpenCV Integration**
 
 
