@@ -11,6 +11,6 @@
 
 ## **- Dev Notes -**
 ### * *[Vitamio Integration](https://github.com/AJRdev/ARDrone-Android/wiki/Vitamio-Integration) **
-### * **OpenCV Integration**
+
 
 
