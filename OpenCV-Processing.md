@@ -1,11 +1,12 @@
 ### 1. Presentation of OpenCV
 
-OpenCV (Open Source Computer Vision) is a library of programming functions mainly aimed at real-time computer vision, developed by Intel Russia research center in Nizhny Novgorod, and now supported by Willow Garage and Itseez.[1] It is free for use under the open-source BSD license. The library is cross-platform. It focuses mainly on real-time image processing. If the library finds Intel's Integrated Performance Primitives on the system, it will use these proprietary optimized routines to accelerate itself.
+> "OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code."
+[OpenCV Official Website](http://opencv.org/about.html)
 
-### 2. OpenCv Workflow in our project
+### 2. OpenCV Workflow in our project
 
 * Grab the frame delivered by the drone embedded camera
-* Process this frame through OpenCv 
+* Process this frame through OpenCV
 * Add UI indications on the frame if needed (highlight the tracked object,number of objects,...)
 * Re-deliver the frame on the user's phone's screen with modifications
 * Controlling the drone autmotically regarding the feature of OpenCV wanted by the user (color detection,object tracking,...)
