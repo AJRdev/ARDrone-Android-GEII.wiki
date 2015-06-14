@@ -30,6 +30,7 @@ onBufferingUpdate(MediaPlayer mp, int percent) is a event listener that triggers
 In our project we have enabled color detection and tracking with OpenCV.
 We are going to explain the worflow of this feature : 
  * The user touches on his device screen's (where the video stream of the drone's camera is shown) the colored object he wants to track.
+
  * We gather the coordinates of the touch on the screen, then we give it to the OpenCV engine
  * OpenCV detects the color of the object at the touch coordinates 
  * OpenCV search the presence of this color on the frame and return us array of matrix of points representing areas on the frame that matches with this color.
