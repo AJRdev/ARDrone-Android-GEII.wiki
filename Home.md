@@ -3,6 +3,7 @@
 ## **- Features Notes -**
 
 *  Controlling the Drone
+*  Vitamio Library
 * [OpenCV Workflow](https://github.com/AJRdev/ARDrone-Android-GEII/wiki/OpenCV-Processing)
 
 ## **- Documentation -**
