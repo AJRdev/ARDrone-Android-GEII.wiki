@@ -8,7 +8,7 @@
 
 ## **- Documentation -**
 
-*  [JavadocReference](http://ajrdev.github.io/ARDrone-Android-GEII/index.html )
+*  [Javadoc Reference](http://ajrdev.github.io/ARDrone-Android-GEII/index.html )
 
 ## **- Dev Notes -**
 *  [Vitamio Integration](https://github.com/AJRdev/ARDrone-Android/wiki/Vitamio-Integration) 
