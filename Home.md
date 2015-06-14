@@ -11,6 +11,7 @@
 
 ## **- Dev Notes -**
 ### * [Vitamio Integration](https://github.com/AJRdev/ARDrone-Android/wiki/Vitamio-Integration) 
+### * [Project Improvements](https://github.com/AJRdev/ARDrone-Android-GEII/wiki/Project-Improvements) 
 
 
 
