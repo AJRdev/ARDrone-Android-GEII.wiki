@@ -1,1 +1,0 @@
-### [API](http://ajrdev.github.io/ARDrone-Android-GEII/index.html )
